@@ -7,15 +7,15 @@
 // WIFI  (put your own values)
 // ==========================
 
-const char* WIFI_SSID = "Redmi 13";
-const char* WIFI_PASS = "hibahiba.";
+const char* WIFI_SSID = "##";
+const char* WIFI_PASS = "##";
 
 
 // ==========================
 // MQTT  (your PC's local IP, not localhost)
 // ==========================
 
-const char* BROKER = "172.25.44.46";
+const char* BROKER = "##";
 const int   BROKER_PORT = 1883;
 
 
