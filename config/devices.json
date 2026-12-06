@@ -1,0 +1,39 @@
+{
+  "intents": [
+    "set_device_state",
+    "get_device_state",
+    "get_temperature",
+    "get_humidity",
+    "get_presence",
+    "set_auto_mode"
+  ],
+  "actions": [
+    "on",
+    "off"
+  ],
+  "devices": {
+    "bedroom_light": {
+      "topic": "home/bedroom/light1/set",
+      "state_topic": "home/bedroom/light1/state"
+    },
+    "fan": {
+      "topic": "home/livingroom/fan/set",
+      "state_topic": "home/livingroom/fan/state"
+    }
+  },
+  "sensors": {
+    "temperature": "home/livingroom/temperature",
+    "humidity": "home/livingroom/humidity",
+    "presence": "home/livingroom/presence"
+  },
+  "automation": {
+    "enabled": true,
+    "light_device": "bedroom_light",
+    "fan_device": "fan",
+    "light_on_presence": true,
+    "absence_timeout_s": 30,
+    "fan_on_temp": 28,
+    "fan_off_temp": 26,
+    "manual_override_s": 600
+  }
+}
